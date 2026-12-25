@@ -1,5 +1,4 @@
 public class Product {
-    // Shared by all Product objects: the next ID to hand out
     private static int idGenerator = 1;
 
     private int id;
@@ -7,13 +6,11 @@ public class Product {
     private String category;
     private double price;
 
-    // No-argument constructor
     public Product() {
         this.id = idGenerator;
         idGenerator++;
     }
 
-    // Parameterized constructor
     public Product(String name, String category, double price) {
         this.id = idGenerator;
         idGenerator++;
@@ -22,7 +19,6 @@ public class Product {
         this.price = price;
     }
 
-    // Getters
     public int getId() {
         return id;
     }
@@ -39,7 +35,6 @@ public class Product {
         return price;
     }
 
-    // Setters (no setter for id: IDs are generated automatically)
     public void setName(String name) {
         this.name = name;
     }
